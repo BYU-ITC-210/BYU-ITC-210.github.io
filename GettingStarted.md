@@ -12,7 +12,7 @@ These first steps will set you up for success in CYBER 210
 			* Your major
 			* Something you hope to learn in the class
 			* Something you like.
-* Review the [Computer Requirements]() and form a strategy for how you will address them. You always have the option of using the lab computers.
+* Review the [Computer Requirements](/ComputerRequirements) and form a strategy for how you will address them. You always have the option of using the lab computers.
 * Review all of the CYBER 210 information on LearningSuite. Pay special attention to the schedule tab.
 * Create an account on [Github.com](http://GitHub.com){:target="_blank"} if you do not have one already.
 * Review the syllabus and take the Syllabus and Policy Quiz.
